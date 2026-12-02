@@ -1,12 +1,96 @@
 <!DOCTYPE html>
-<html>
+<html lang="hi">
 <head>
-  <title>My Personal Website</title>
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title lang="en">Kishor Rajput — Personal Website</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: linear-gradient(135deg, #0f172a, #1e293b);
+      color: #f8fafc;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+
+    .card {
+      max-width: 520px;
+      width: 100%;
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      border-radius: 20px;
+      padding: 36px 28px;
+      text-align: center;
+      backdrop-filter: blur(10px);
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.35);
+    }
+
+    .badge {
+      display: inline-block;
+      font-size: 13px;
+      font-weight: 600;
+      color: #38bdf8;
+      background: rgba(56, 189, 248, 0.12);
+      padding: 6px 14px;
+      border-radius: 999px;
+      margin-bottom: 18px;
+    }
+
+    h1 {
+      font-size: 32px;
+      line-height: 1.25;
+      margin-bottom: 10px;
+    }
+
+    h2 {
+      font-size: 18px;
+      font-weight: 500;
+      color: #cbd5e1;
+      margin-bottom: 16px;
+    }
+
+    p {
+      font-size: 15px;
+      line-height: 1.6;
+      color: #94a3b8;
+      margin-bottom: 24px;
+    }
+
+    .btn {
+      display: inline-block;
+      text-decoration: none;
+      background: #38bdf8;
+      color: #0f172a;
+      font-weight: 700;
+      padding: 12px 22px;
+      border-radius: 12px;
+      font-size: 14px;
+    }
+
+    .btn:focus-visible {
+      outline: 2px solid #f8fafc;
+      outline-offset: 4px;
+    }
+  </style>
 </head>
-<body style="text-align:center; font-family:Arial; padding:40px;">
-  <h1>Welcome Kishor!</h1>
-  <h2>My Personal Website</h2>
-  <p>My website is working!</p>
+<body id="top">
+  <main class="card" lang="en">
+    <div class="badge">Live on Netlify</div>
+    <h1>Welcome Kishor!</h1>
+    <h2>My Personal Website</h2>
+    <p lang="hi-Latn">
+      Meri website ab naye aur saaf design ke saath live hai. Aage main yahan apni jaankari, kaam aur links jodunga.
+    </p>
+    <a class="btn" href="#top">Website Ready</a>
+  </main>
 </body>
 </html>
